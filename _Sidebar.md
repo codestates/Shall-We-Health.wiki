@@ -1,13 +1,17 @@
-## 𝑺𝒉𝒂𝑙𝑙 𝙒𝒆 𝙃𝒆𝒂𝑙𝒕𝒉 🏋🏻‍♀️?
+## 🏋🏻‍♀️ 𝑺𝒉𝒂𝑙𝑙 𝙒𝒆 𝙃𝒆𝒂𝑙𝒕𝒉 ?
 
-### Home 🏡
+### 🏡 Home 
   - [wiki](https://github.com/codestates/Shall-We-Health/wiki)
 
 ---
 
-### Rules 🤙🏻
+### 🤙🏻 Team Rule 
+  -  [GitHub 사용 규칙](https://github.com/codestates/Shall-We-Health/wiki/githubRule)
+  -  [Project 진행 규칙](https://github.com/codestates/Shall-We-Health/wiki/projectRule)
+
+---
+### Position
   - [Worklog](https://github.com/codestates/Shall-We-Health/wiki/Worklog)
-  - [Team Rule](https://github.com/codestates/Shall-We-Health/wiki/Team-Rule)
 
 ---
 
