@@ -6,7 +6,7 @@
 <div markdown="1">
    
 - Position : Back Stack
-- Stack: node js, express, mysql2, react, react-datepicker, ckeditor, html-react-parser, multer, axios,  fs, nodemailer, node-schedule
+- Stack: 
 - Contributions
   - 
 </div>
@@ -18,7 +18,7 @@
 <div markdown="1">       
 
 - Position : Front Stack
-- Stack: node js, express, mysql2, react, redux, axios
+- Stack: 
 - Contributions
   - 
 </div>
@@ -30,7 +30,7 @@
 <div markdown="1">       
 
 - Position : Front Stack
-- Stack: node js, express, mysql2, react, axios, nodemailer, jsonwebtoken, cookie-parser
+- Stack: 
 - Stack: 
 - Contributions
   - 
