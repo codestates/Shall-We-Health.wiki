@@ -8,7 +8,7 @@
 - Position : Back Stack
 - Stack: 
 - Contributions
-  - 
+  - 업데이트 예정
 </div>
 </details>
 
@@ -20,7 +20,7 @@
 - Position : Front Stack
 - Stack: 
 - Contributions
-  - 
+  - 업데이트 예정
 </div>
 </details>
 
@@ -33,7 +33,7 @@
 - Stack: 
 - Stack: 
 - Contributions
-  - 
+  - 업데이트 예정
 </div>
 </details>
 
@@ -46,8 +46,8 @@
 - Stack: 
 - Contributions
   - Front
-    - 
+    - 업데이트 예정
   - Back
-    - 
+    - 업데이트 예정
 </div>
 </details>
