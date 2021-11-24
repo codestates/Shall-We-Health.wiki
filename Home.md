@@ -3,11 +3,11 @@
 ![](https://images.velog.io/images/bbaa3218/post/ae91be39-7433-4668-bc5d-25dd89c16e4c/logo.svg)
 ## About
 
-운동을 해야하는데 도움받을 사람이 필요할 땐? **Shall We Health ?**
+운동을 해야하는데 도움받을 사람이 필요할 땐 **Shall We Health ?**
 <br/><br/>
-누군가와 같이 운동을 하고싶은데 사람이 필요할 땐? **Shall We Health ?**
+누군가와 같이 운동을 하고싶은데 사람이 필요할 땐 **Shall We Health ?**
 <br/><br/>
-동네에서 번개로 헬스파트너를 찾고 싶을 땐? **Shall We Health ?** 
+동네에서 번개로 헬스파트너를 찾고 싶을 땐 **Shall We Health ?** 
 <br/> <br/><br/>
 
 더이상 친구들에게 헬스하러가자고 강요할 필요가 없습니다!
