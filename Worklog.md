@@ -36,7 +36,7 @@
 <summary>임유빈</summary>
 <div markdown="1">   
     
-- Position : Front
+- Position : Front Stack
 - Stack:
 - Contributions
   - Home
