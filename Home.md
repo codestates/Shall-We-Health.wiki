@@ -3,16 +3,20 @@
 ![](https://images.velog.io/images/bbaa3218/post/ae91be39-7433-4668-bc5d-25dd89c16e4c/logo.svg)
 ## About
 
-운동을 해야하는데 도움받을 사람이 필요할 땐? **Shall We Health ? ** <br/>
-
-누군가와 같이 운동을 하고싶은데 사람이 필요할 땐? **Shall We Health ? ** <br/>
-
-동네에서 번개로 헬스파트너를 찾고 싶을 땐? **Shall We Health ? ** <br/> <br/><br/>
+운동을 해야하는데 도움받을 사람이 필요할 땐? **Shall We Health ?**
+<br/><br/>
+누군가와 같이 운동을 하고싶은데 사람이 필요할 땐? **Shall We Health ?**
+<br/><br/>
+동네에서 번개로 헬스파트너를 찾고 싶을 땐? **Shall We Health ?** 
+<br/> <br/><br/>
 
 더이상 친구들에게 헬스하러가자고 강요할 필요가 없습니다!
+<br/>
 그저 **Shall We Health**에 접속하셔서 주위에서 마음맞는 운동 파트너를 찾아보세요🏋🏻‍♀️
+<br/>
 **운동부위** / **운동레벨** 등을 확인하여 매칭이 이루어지는 서비스
- **Shall We Health ? ** 에서 만나보실 수 있습니다
+<br/>
+_ **Shall We Health ?**_ 에서 만나보실 수 있습니다
 
 --- 
 ### Shall We Health에서는...
