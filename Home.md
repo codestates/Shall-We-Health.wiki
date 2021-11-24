@@ -1,8 +1,8 @@
-# 프로젝트 소개:
-## LOGO
+# 🏋🏻‍♀️ 𝑺𝒉𝒂𝑙𝑙 𝙒𝒆 𝙃𝒆𝒂𝑙𝒕𝒉 ?
+
+### LOGO
 ![](https://images.velog.io/images/bbaa3218/post/ae91be39-7433-4668-bc5d-25dd89c16e4c/logo.svg)
 ## About
-
 운동을 해야하는데 도움받을 사람이 필요할 땐 **Shall We Health ?**
 <br/><br/>
 누군가와 같이 운동을 하고싶은데 사람이 필요할 땐 **Shall We Health ?**
