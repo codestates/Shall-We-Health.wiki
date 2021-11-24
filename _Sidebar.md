@@ -18,7 +18,7 @@
 ### 기획
   - [Requirements](https://github.com/codestates/Shall-We-Health/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Shall-We-Health/wiki/DB-Schema)
-  - [Wireframe](https://github.com/codestates/Shall-We-Health/wiki/Wireframe)
+  - [Prototype(Wireframe)](https://github.com/codestates/Shall-We-Health/wiki/Wireframe)
   - [API](https://github.com/codestates/Shall-We-Health/wiki/API-Document)
   - [Tech Stack](https://github.com/codestates/Shall-We-Health/wiki/Tech-Stack)
 ---
