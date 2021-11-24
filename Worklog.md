@@ -27,7 +27,8 @@
 
 <details>
 <summary>임유빈</summary>
-<div markdown="1">       
+<div markdown="1">   
+    
 - Position : Front
 - Stack:
 - Contributions
