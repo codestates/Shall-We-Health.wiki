@@ -20,7 +20,14 @@
 - Position : Front Stack
 - Stack: 
 - Contributions
-  - 업데이트 예정
+  - SignUp
+    - 회원가입 페이지 구현(메일 인증 및 유효성 검사 포함)
+    - 비밀번호 찾기 기능 구현
+  - Login
+    - OAtuh 로그인 기능 구현
+    - 일반유저 로그인 기능 구현
+  - Caht
+    - Socket.io를 이용한 채팅 기능 구현
 </div>
 </details>
 
