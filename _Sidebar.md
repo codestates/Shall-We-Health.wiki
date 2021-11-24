@@ -20,7 +20,6 @@
   - [DB schema](https://github.com/codestates/Shall-We-Health/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/Shall-We-Health/wiki/Wireframe)
   - [API](https://github.com/codestates/Shall-We-Health/wiki/API-Document)
-  - [FlowChart](https://github.com/codestates/Shall-We-Health/wiki/Flow-Chart)
   - [Tech Stack](https://github.com/codestates/Shall-We-Health/wiki/Tech-Stack)
 ---
 ### 기록 🖊
