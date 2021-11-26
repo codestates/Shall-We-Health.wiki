@@ -2,7 +2,7 @@
 
 
 <details>
-<summary>김소현</summary>
+<summary>김소현 [ Back Stack ]</summary>
 <div markdown="1">
    
 - Position : Back Stack
@@ -44,7 +44,7 @@
 
 
 <details>
-<summary>문선영</summary>
+<summary>문선영[ Front Stack ]</summary>
 <div markdown="1">       
 
 - Position : Front Stack
@@ -63,7 +63,7 @@
 
 
 <details>
-<summary>임유빈</summary>
+<summary>임유빈 [ Front Stack ]</summary>
 <div markdown="1">   
     
 - Position : Front Stack
@@ -87,7 +87,7 @@
 
 
 <details>
-<summary>안광의</summary>
+<summary>안광의[ Full Stack ]</summary>
 <div markdown="1">       
 
 - Position : Full Stack
