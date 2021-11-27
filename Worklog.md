@@ -2,10 +2,10 @@
 
 
 <details>
-<summary>김소현 [ Back Stack ]</summary>
+<summary>김소현 [ Back end ]</summary>
 <div markdown="1">
    
-- Position : Back Stack
+- Position : Back-End
 - Stack: 
 - Contributions
   - API 작성
@@ -44,7 +44,7 @@
 
 
 <details>
-<summary>문선영[ Front Stack ]</summary>
+<summary>문선영[ Front-End ]</summary>
 <div markdown="1">       
 
 - Position : Front Stack
@@ -63,7 +63,7 @@
 
 
 <details>
-<summary>임유빈 [ Front Stack ]</summary>
+<summary>임유빈 [ Front-End ]</summary>
 <div markdown="1">   
     
 - Position : Front Stack
