@@ -91,7 +91,7 @@
 <div markdown="1">       
 
 - Position : Full Stack
-- Stack: 
+- Stack: react, redux, axios
 - Contributions
   - 네비게이션 바 구현
   - 매칭 게시판 구현
