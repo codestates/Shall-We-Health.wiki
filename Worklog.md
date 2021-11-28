@@ -2,7 +2,7 @@
 
 
 <details>
-<summary>김소현 [ Back end ]</summary>
+<summary>김소현 [ Back-end ]</summary>
 <div markdown="1">
    
 - Position : Back-End
