@@ -61,7 +61,7 @@ opnion0055: 구분 코드 해결: #123
 |dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
 |feature|feature/이슈번호-컴포넌트명<br/>feature/issueNum-name|dev에 병합|
 |layout|layout/이슈번호-컴포넌트명<br/>layout/issueNum-name|dev에 병합|
-|fix|fix/이슈번호-컴포넌트명<br/>feature/issueNum-name|dev에 병합|
+|fix|fix/이슈번호-컴포넌트명<br/>fix/issueNum-name|dev에 병합|
 |hotfix	|hotfix/이슈번호<br/>hotfix/#911|마스터에 병합|
 
 
