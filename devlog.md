@@ -41,6 +41,6 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | 1주차 |[11/22](https://github.com/codestates/Shall-We-Health/issues/4)|[11/23](https://github.com/codestates/Shall-We-Health/issues/9)|[11/24](https://github.com/codestates/Shall-We-Health/issues/47)|[11/25](https://github.com/codestates/Shall-We-Health/issues/52)|[11/26](https://github.com/codestates/Shall-We-Health/issues/97)|
 | 2주차 |[11/29](https://github.com/codestates/Shall-We-Health/issues/98)|[11/30](https://github.com/codestates/Shall-We-Health/issues/127)|[12/01](https://github.com/codestates/Shall-We-Health/issues/128)|[12/02](https://github.com/codestates/Shall-We-Health/issues/191)|[12/03](https://github.com/codestates/Shall-We-Health/issues/192)|
-| 3주차 |12/06|[12/07](https://github.com/codestates/Shall-We-Health/issues/220)|12/08|12/09|12/10|
-| 4주차 |12/13|12/14|12/15|12/16|12/17|
+| 3주차 |[12/06](https://github.com/codestates/Shall-We-Health/issues/203)|[12/07](https://github.com/codestates/Shall-We-Health/issues/220)|[12/08](https://github.com/codestates/Shall-We-Health/issues/292)|[12/09](https://github.com/codestates/Shall-We-Health/issues/293)|[12/10](https://github.com/codestates/Shall-We-Health/issues/294)|
+| 4주차 |[12/13](https://github.com/codestates/Shall-We-Health/issues/295)|[12/14](https://github.com/codestates/Shall-We-Health/issues/296)|[12/15](https://github.com/codestates/Shall-We-Health/issues/308)|12/16|12/17|
 | 5주차 |12/20|:-:|:-:|:-:|:-:|
