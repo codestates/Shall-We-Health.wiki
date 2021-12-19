@@ -47,7 +47,7 @@
 <summary>문선영[ Front-End ]</summary>
 <div markdown="1">       
 
-- Position : Front Stack
+- Position : Front-End
 - Stack: axios, nodemailer, socket.io , react, jwt
 - Contributions
   - SignUp
@@ -67,7 +67,7 @@
 <summary>임유빈 [ Front-End ]</summary>
 <div markdown="1">   
     
-- Position : Front Stack
+- Position : Front-End
 - Stack: react, redux, axios,kakaoMap
 - Contributions
   - Home
