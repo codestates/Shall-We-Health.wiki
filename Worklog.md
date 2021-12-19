@@ -81,7 +81,7 @@
     - 신청자가 실질적으로 신청버튼을 누르는 페이지
   
   - 배포
-    - 배포자동화
+    - CodeBuild/ CodeDeploy/ CodePipeline을 통한 배포자동화
 
 </div>
 </details>
