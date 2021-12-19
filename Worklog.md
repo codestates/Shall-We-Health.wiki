@@ -68,7 +68,7 @@
 <div markdown="1">   
     
 - Position : Front Stack
-- Stack: react, redux, axios,
+- Stack: react, redux, axios,kakaoMap
 - Contributions
   - Home
     - 서비스 이용방법 및 소개 
