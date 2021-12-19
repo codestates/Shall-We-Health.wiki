@@ -48,16 +48,17 @@
 <div markdown="1">       
 
 - Position : Front Stack
-- Stack: 
+- Stack: axios, nodemailer, socket.io , react, jwt
 - Contributions
   - SignUp
-    - 회원가입 페이지 구현(메일 인증 및 유효성 검사 포함)
-    - 비밀번호 찾기 기능 구현
+    - nodemailer를 이용 한 이메일 인증 회원가입 기능구현 (server/client)
+    - nodemailer를 이용 한 이메일 인증 비밀번호 찾기 기능 구현 (server/client)
   - Login
-    - OAtuh 로그인 기능 구현
+    - OAtuh 카카오 로그인 기능 구현
+    - OAtuh 네이버 로그인 기능 구현
     - 일반유저 로그인 기능 구현
   - Caht
-    - Socket.io를 이용한 채팅 기능 구현
+    - Socket.io를 이용한 실시간 채팅 기능 구현
 </div>
 </details>
 
