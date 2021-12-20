@@ -6,7 +6,7 @@
 <div markdown="1">
    
 - Position : Back-End
-- Stack: 
+- Stack: node.js, express, jwt, pm2, sequelize, mysql2, socket.io, RDS, EC2, ELB, Route53, Cloudfront, cm, S3, Codedeploy, Codepipeline
 - Contributions
   - API 작성
   - Pagination 구현 
