@@ -57,7 +57,7 @@
     - OAtuh 카카오 로그인 기능 구현
     - OAtuh 네이버 로그인 기능 구현
     - 일반유저 로그인 기능 구현
-  - Caht
+  - Chat
     - Socket.io를 이용한 실시간 채팅 기능 구현
 </div>
 </details>
@@ -68,7 +68,7 @@
 <div markdown="1">   
     
 - Position : Front-End
-- Stack: react, redux, axios,kakaoMap
+- Stack: react, redux, axios, kakaoMap
 - Contributions
   - Home
     - 서비스 이용방법 및 소개 
